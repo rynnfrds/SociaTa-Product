@@ -88,6 +88,21 @@ Tambahkan akun lain dengan cara yang sama sesuai batas paket Anda. Akun yang ter
 - **Activity** menampilkan riwayat dan status tugas. **Task Cleared** berarti tugas telah diproses, tetapi belum tentu dibayar. Periksa pembayaran akhir di PR.SOCIAL.
 - **Settings** berisi pengaturan aplikasi, termasuk jumlah jendela browser dan pilihan tetap berjalan saat jendela ditutup.
 
+## Penggunaan RAM
+
+RAM dipakai oleh dashboard SociaTa dan jendela Instagram yang sedang terbuka. Makin banyak jendela Instagram yang bekerja bersamaan, makin besar penggunaan RAM. Akun yang tersimpan tidak harus memiliki jendela terbuka setiap saat.
+
+Di **Settings → Instagram browser**, Anda bisa mengatur:
+
+| Pengaturan | Apa pengaruhnya? |
+| --- | --- |
+| **Low memory mode** | Pilihan awal untuk komputer dengan RAM terbatas. SociaTa memakai satu slot browser dan menutup browser latar belakang yang menganggur setelah 5 detik. Akun dapat menunggu giliran lebih lama. |
+| **Concurrent browser slots** | Jumlah browser Instagram yang boleh bekerja bersamaan ketika mode hemat RAM mati. Mulai dari satu slot jika komputer terasa berat. |
+| **Close idle browsers after (seconds)** | Jeda sebelum browser latar belakang yang menganggur ditutup. Jeda lebih singkat membantu membebaskan RAM lebih cepat. |
+| **Memory budget for new browsers (MiB)** | Ambang untuk membuka browser Instagram baru. Setelan awal 1.024 MiB (sekitar 1 GB). Ini bukan batas total RAM dan tidak menghentikan tugas yang sedang berjalan. |
+
+Jeda automation sebelum mengubah mode hemat RAM, slot, atau waktu tutup browser. Tutup jendela Instagram yang Anda buka jika sudah selesai memantau. Jika **Keep running in the system tray when closed** aktif, menutup dashboard tetap membiarkan SociaTa berjalan di area notifikasi.
+
 ## Pertanyaan umum
 
 ### Bagaimana cara memperbarui aplikasi?
@@ -173,6 +188,21 @@ Repeat for other accounts within your plan limit. An account linked through the 
 - **Overview:** Select a number to change the chart and choose a three- or seven-day period.
 - **Activity:** Review task history and status. **Task Cleared** does not necessarily mean payment was received. Check final payments in PR.SOCIAL.
 - **Settings:** Adjust application preferences, including browser slots and whether the app stays open when its window closes.
+
+### RAM usage
+
+The dashboard and open Instagram windows use RAM. More windows working at the same time generally use more RAM. Saved accounts do not need to keep a window open.
+
+Under **Settings → Instagram browser**, you can adjust:
+
+| Setting | What it does |
+| --- | --- |
+| **Low memory mode** | A good starting point for computers with limited RAM. SociaTa uses one browser slot and closes idle background browsers after 5 seconds. Accounts may wait longer for their turn. |
+| **Concurrent browser slots** | How many Instagram browsers can work at once when Low memory mode is off. Start with one if your computer feels slow. |
+| **Close idle browsers after (seconds)** | How long an idle background browser stays open. A shorter wait can free RAM sooner. |
+| **Memory budget for new browsers (MiB)** | The threshold for opening a new Instagram browser. The default is 1,024 MiB (about 1 GB). This is not a total RAM cap and does not stop running tasks. |
+
+Pause automation before changing Low memory mode, slot count, or idle timeout. Close Instagram windows you opened when you are done watching them. If **Keep running in the system tray when closed** is on, SociaTa keeps running in the notification area after you close the dashboard.
 
 ### Frequently asked questions
 
