@@ -103,6 +103,21 @@ Di **Settings → Instagram browser**, Anda bisa mengatur:
 
 Jeda automation sebelum mengubah mode hemat RAM, slot, atau waktu tutup browser. Tutup jendela Instagram yang Anda buka jika sudah selesai memantau. Jika **Keep running in the system tray when closed** aktif, menutup dashboard tetap membiarkan SociaTa berjalan di area notifikasi.
 
+### Benchmark RAM Windows
+
+Pengukuran dilakukan pada 29 Desember 2026 dengan SociaTa v0.1.2 dan Electron 43.10.1 di Windows 11 Pro (build 22621). Simulasi memakai 20 akun sintetis, halaman Instagram lokal, dan respons PR.SOCIAL tiruan. Otomatisasi menjalankan tugas Like bergantian dengan jeda satu detik. Mode normal memakai dua slot browser, sedangkan Low memory mode memakai satu slot dan menutup browser latar belakang setelah lima detik menganggur.
+
+| Kondisi | Mode normal | Low memory mode |
+| --- | ---: | ---: |
+| Dashboard terbuka, otomatisasi belum berjalan, 0 browser Instagram | 341 MiB | 379 MiB |
+| Dashboard terbuka, awal otomatisasi, 1 browser Instagram | 459 MiB | 488 MiB |
+| Dashboard terbuka, otomatisasi berjalan, 2 browser Instagram | 583 MiB pada putaran awal, 587 MiB sebelum dashboard ditutup | — |
+| Dashboard ditutup ke tray, otomatisasi tetap berjalan | 495–499 MiB | 389–396 MiB |
+
+Saat berjalan di tray, Low memory mode menghemat sekitar **100 MiB (21%)** dalam simulasi ini. Jumlah tugas selesai tetap bertambah setelah dashboard ditutup, baik di mode normal maupun Low memory mode.
+
+Angka di atas menjumlahkan *working set* semua proses Electron milik SociaTa. Halaman Instagram asli dapat memakai RAM berbeda. Nilai kolom **Memory** di Task Manager juga dapat berbeda karena Windows dapat menampilkan *private working set*.
+
 ## Pertanyaan umum
 
 ### Bagaimana cara memperbarui aplikasi?
@@ -203,6 +218,21 @@ Under **Settings → Instagram browser**, you can adjust:
 | **Memory budget for new browsers (MiB)** | The threshold for opening a new Instagram browser. The default is 1,024 MiB (about 1 GB). This is not a total RAM cap and does not stop running tasks. |
 
 Pause automation before changing Low memory mode, slot count, or idle timeout. Close Instagram windows you opened when you are done watching them. If **Keep running in the system tray when closed** is on, SociaTa keeps running in the notification area after you close the dashboard.
+
+### Windows RAM benchmark
+
+The benchmark ran on December 29, 2026 with SociaTa v0.1.2 and Electron 43.10.1 on Windows 11 Pro (build 22621). It used 20 synthetic accounts, local Instagram fixtures, and mocked PR.SOCIAL responses. Automation rotated through Like tasks with a one-second gap. Normal mode used two browser slots. Low memory mode used one slot and closed idle background browsers after five seconds.
+
+| Scenario | Normal mode | Low memory mode |
+| --- | ---: | ---: |
+| Dashboard open, automation off, 0 Instagram browsers | 341 MiB | 379 MiB |
+| Dashboard open, automation starting, 1 Instagram browser | 459 MiB | 488 MiB |
+| Dashboard open, automation running, 2 Instagram browsers | 583 MiB in the first pass, 587 MiB before closing the dashboard | — |
+| Dashboard closed to tray, automation still running | 495–499 MiB | 389–396 MiB |
+
+In the tray, Low memory mode saved about **100 MiB (21%)** in this simulation. The completed task count kept increasing after the dashboard closed in both modes.
+
+The figures add up the working sets of all SociaTa Electron processes. Live Instagram pages can use a different amount of RAM. Task Manager may also display a different number if the **Memory** column reports private working set.
 
 ### Frequently asked questions
 
