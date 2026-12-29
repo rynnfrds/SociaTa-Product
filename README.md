@@ -1,5 +1,7 @@
 <p align="center"><img src="logo.png" width="76" alt=""></p>
 <h1 align="center">SociaTa</h1>
+<p align="center"><a href="#bahasa-indonesia">Bahasa Indonesia</a> · <a href="#english">English</a></p>
+<h2 id="bahasa-indonesia">Bahasa Indonesia</h2>
 <p align="center">Kelola akun Instagram, pantau tugas PR.SOCIAL, dan tinjau aktivitas dari satu aplikasi desktop.</p>
 <p align="center">
   <a href="https://github.com/rynnfrds/SociaTa-Product/releases/download/v0.1.1/SociaTa-0.1.1-x64.exe"><strong>Unduh untuk Windows x64</strong></a> ·
@@ -111,3 +113,79 @@ Periksa status di **License**. Pastikan komputer terhubung ke internet dan klik 
 Gunakan tombol **Support** di **License** jika tersedia, atau hubungi penjual. Jelaskan masalah, versi aplikasi, jenis komputer, dan pesan kesalahan yang muncul. Tutupi data pribadi pada tangkapan layar. Jangan bagikan kata sandi, kode lisensi, Worker key, atau data sesi masuk.
 
 Gunakan hanya akun yang kamu miliki atau berwenang kelola. Patuhi ketentuan Instagram dan PR.SOCIAL. Penggunaan otomatisasi dapat menyebabkan pembatasan akun.
+
+---
+
+<h2 id="english">English</h2>
+
+SociaTa is a desktop app for managing PR.SOCIAL Instagram tasks, monitoring accounts, and reviewing activity.
+
+**Download:** [Windows 64-bit](https://github.com/rynnfrds/SociaTa-Product/releases/download/v0.1.1/SociaTa-0.1.1-x64.exe) · [Linux x86_64](https://github.com/rynnfrds/SociaTa-Product/releases/download/v0.1.1/SociaTa-0.1.1-x86_64.AppImage) · [Latest release](https://github.com/rynnfrds/SociaTa-Product/releases/latest)
+
+The screenshots above use example accounts and activity.
+
+### Before you begin
+
+You need a Windows 64-bit or Linux x86_64 computer, an internet connection, a PR.SOCIAL account and **Worker key**, Instagram accounts you own or are authorized to manage, and a SociaTa license key or a trial if available.
+
+### 1. Install and open SociaTa
+
+**Windows:** Download the Windows file above, open it, and follow the installation instructions. Windows may show an unknown publisher warning because the v0.1.1 installer is not digitally signed. Download only from the [official release page](https://github.com/rynnfrds/SociaTa-Product/releases).
+
+**Linux:** Download the AppImage to a writable folder such as Downloads. Open a terminal in that folder and run:
+
+```sh
+chmod +x SociaTa-0.1.1-x86_64.AppImage
+./SociaTa-0.1.1-x86_64.AppImage
+```
+
+Download only the file for your operating system. You do not need to open the other release files.
+
+### 2. Activate SociaTa
+
+Open **License**, enter the license key supplied by the seller, and click **Activate license**. Alternatively, select **Start trial** if it is available. Your license period starts on first activation. Keep your key safe in case you change computers.
+
+### 3. Connect PR.SOCIAL
+
+Open **Settings**, enter your PR.SOCIAL Worker key (usually beginning with `prsa_`), and click **Connect**. On a personal computer, select **Remember key using system keyring** before connecting if you want to save it. The Worker key is different from your Instagram password and SociaTa license key; do not share it.
+
+### 4. Add Instagram accounts
+
+1. Open **Accounts** and click **Link account**.
+2. Enter the Instagram username without `@`, then select **Link account**.
+3. Click **Sign in** for the account and sign in through the Instagram window.
+4. Return to SociaTa. **Saved session** means the sign-in session is saved on this computer.
+
+Repeat for other accounts within your plan limit. An account linked through the regular PR.SOCIAL website cannot also be linked to a Worker key.
+
+### 5. Run tasks
+
+1. Under **Accounts**, select **Like**, **Follow**, or both for each account.
+2. If **Confirm with first like** appears, follow its instructions before running Follow tasks.
+3. Set the minimum wait between tasks in seconds. For example, `300` means five minutes.
+4. Click **Start automation**. Tasks wait for available orders and account cooldowns.
+5. Click **Pause all** to pause. Use **Open Instagram** to open the account window and watch the process.
+
+**Start sync** refreshes account information and limits; it does not start automated tasks. Use **Start automation** in **Accounts** for that.
+
+### Check your results
+
+- **Overview:** Select a number to change the chart and choose a three- or seven-day period.
+- **Activity:** Review task history and status. **Task Cleared** does not necessarily mean payment was received. Check final payments in PR.SOCIAL.
+- **Settings:** Adjust application preferences, including browser slots and whether the app stays open when its window closes.
+
+### Frequently asked questions
+
+**How do I update?** Starting with v0.1.1, SociaTa checks for updates when opened. When **Ready to install** appears in **License**, finish active tasks, stop sync and automation, then click it. If an update fails, download the installer from the [latest release](https://github.com/rynnfrds/SociaTa-Product/releases/latest). If you still use v0.1.0, quit SociaTa completely, including from its icon in the notification area near the clock, and install v0.1.1 manually once.
+
+**How do I buy or renew a license?** Open **License** to see available plans. Use **Buy license** or **Renew license** if available; otherwise contact the seller.
+
+**How do I move to another computer?** Save your key using **Copy license key** on the old computer. On the new computer, open **License**, enter the key, and select **Transfer to this device**. If the device limit is reached, access is moved from the longest-linked device. A waiting period may apply. Local history and Instagram sessions do not transfer; sign in again on the new computer.
+
+**Why is the app read-only?** Check **License**, connect to the internet, and click **Refresh license**. If your license has expired, renew it to run tasks again.
+
+### Help and privacy
+
+Use **Support** in **License** if available, or contact the seller. Describe the problem, application version, operating system, and any error message. Hide personal information in screenshots. Never share your password, license key, Worker key, or session data.
+
+Use only accounts you own or are authorized to manage. Follow Instagram and PR.SOCIAL terms. Automation may result in account restrictions.
