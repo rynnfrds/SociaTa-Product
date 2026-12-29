@@ -11,51 +11,96 @@
 
 *Semua tangkapan layar menggunakan akun dan aktivitas contoh.*
 
-## Instalasi
+## Sebelum memulai
 
-Tautan unduhan di atas memasang **v0.1.1**. Jika masih memakai v0.1.0, tutup SociaTa melalui menu **system tray**, lalu pasang versi baru secara manual satu kali.
+SociaTa membantu mengelola tugas Like dan Follow PR.SOCIAL untuk akun Instagram Anda. Untuk menggunakannya, siapkan:
 
-**Windows x64** — Unduh dan jalankan berkas `.exe`. Installer v0.1.1 belum ditandatangani secara digital sehingga Windows dapat menampilkan peringatan penerbit tidak dikenal. Pastikan berkas berasal dari [halaman rilis resmi](https://github.com/rynnfrds/SociaTa-Product/releases).
+- Komputer Windows 64-bit atau Linux x86_64 dan koneksi internet.
+- Akun PR.SOCIAL beserta **Worker key**, yaitu kode untuk menghubungkan SociaTa ke PR.SOCIAL.
+- Akun Instagram yang Anda miliki atau berwenang kelola.
+- Kode lisensi SociaTa dari penjual, atau akses percobaan jika tersedia.
 
-**Linux x86_64** — Simpan berkas `.AppImage` di folder yang dapat ditulis oleh pengguna. Buka terminal di folder tersebut dan jalankan:
+## 1. Unduh dan buka aplikasi
+
+### Windows
+
+1. Klik **Unduh untuk Windows** di bagian atas halaman ini.
+2. Buka file yang selesai diunduh dan ikuti petunjuk pemasangan.
+3. Buka SociaTa dari komputer Anda.
+
+Windows mungkin menampilkan peringatan penerbit tidak dikenal karena installer v0.1.1 belum memiliki tanda tangan digital. Pastikan Anda mengunduhnya dari [halaman rilis resmi SociaTa](https://github.com/rynnfrds/SociaTa-Product/releases).
+
+### Linux
+
+1. Klik **Unduh untuk Linux** di bagian atas halaman ini.
+2. Simpan file di folder yang dapat Anda ubah, misalnya **Downloads**.
+3. Buka terminal di folder tersebut, lalu jalankan perintah berikut:
 
 ```sh
 chmod +x SociaTa-0.1.1-x86_64.AppImage
 ./SociaTa-0.1.1-x86_64.AppImage
 ```
 
-Berkas `.yml` dan `.blockmap` dipakai oleh fitur pembaruan otomatis. Kamu cukup mengunduh satu installer sesuai sistem operasi.
+Anda hanya perlu mengunduh satu file untuk sistem operasi Anda; file lain di halaman rilis tidak perlu dibuka.
 
-## Mulai menggunakan SociaTa
+## 2. Aktifkan SociaTa
 
-1. **Aktifkan lisensi.** Buka **License**, masukkan kode `SCTA-…` dari penjual, lalu klik **Activate license**. Jika tersedia, pilih **Start trial** untuk mencoba aplikasi. Masa aktif lisensi dimulai saat aktivasi pertama.
-2. **Hubungkan PR.SOCIAL.** Buka **Settings**, masukkan **Worker key** (`prsa_…`), lalu klik **Connect**. Centang **Remember key using system keyring** jika ingin menyimpannya di komputer pribadi.
-3. **Tambahkan akun.** Di **Accounts**, pilih **Link account**. Klik **Sign in** pada akun yang ditambahkan dan masuk melalui jendela Instagram. Periksa apakah statusnya sudah **Saved session**.
-4. **Pilih tugas.** Centang **Like** atau **Follow** untuk masing-masing akun. Jika diminta, selesaikan **Confirm with first like** sebelum mengaktifkan Follow. Atur jeda antartugas, lalu klik **Start automation**.
+1. Buka menu **License** di SociaTa.
+2. Masukkan kode lisensi yang Anda terima dari penjual, lalu klik **Activate license**.
+3. Jika tersedia tombol **Start trial**, Anda juga dapat memilihnya untuk mencoba aplikasi.
+
+Masa aktif lisensi dimulai saat pertama kali diaktifkan. Simpan kode lisensi di tempat yang aman; kode tersebut diperlukan jika Anda pindah komputer.
+
+## 3. Hubungkan PR.SOCIAL
+
+1. Buka menu **Settings**.
+2. Masukkan Worker key PR.SOCIAL Anda pada kolom yang tersedia. Kode ini biasanya diawali `prsa_`.
+3. Klik **Connect**. Jika ingin menyimpan kode di komputer pribadi, centang **Remember key using system keyring** sebelum menghubungkan.
+
+Worker key berbeda dari kata sandi Instagram dan kode lisensi SociaTa. Jangan bagikan kode ini kepada orang lain.
+
+## 4. Tambahkan akun Instagram
+
+1. Buka menu **Accounts**, lalu klik **Link account**.
+2. Masukkan nama pengguna Instagram tanpa tanda `@`, lalu pilih **Link account**.
+3. Pada akun yang muncul, klik **Sign in**. Masuk ke Instagram di jendela yang terbuka.
+4. Kembali ke SociaTa. Status **Saved session** berarti sesi masuk tersimpan di komputer tersebut.
+
+Tambahkan akun lain dengan cara yang sama sesuai batas paket Anda. Akun yang terhubung melalui situs PR.SOCIAL biasa tidak dapat sekaligus terhubung ke Worker key.
+
+## 5. Jalankan tugas
+
+1. Di menu **Accounts**, pilih tugas **Like**, **Follow**, atau keduanya pada setiap akun.
+2. Jika muncul **Confirm with first like**, ikuti petunjuknya untuk mengonfirmasi akun sebelum menjalankan tugas Follow.
+3. Atur waktu tunggu antartugas dalam detik. Misalnya, `300` berarti lima menit.
+4. Klik **Start automation** untuk mulai. Tugas menunggu pesanan yang tersedia dan batas waktu akun.
+5. Klik **Pause all** untuk menghentikan sementara. Klik **Open Instagram** jika ingin membuka jendela akun dan melihat prosesnya.
 
 ![Accounts SociaTa dengan pengaturan jeda, pilihan Like dan Follow, serta status sesi tiga akun contoh](accounts.png)
 
-**Start sync** memperbarui informasi akun dan batas penggunaan. Untuk menjalankan tugas, gunakan **Start automation** di **Accounts**. Kamu bisa membuka **Open Instagram** untuk melihat prosesnya dan memilih **Pause all** untuk menjeda aktivitas.
+**Start sync** memperbarui informasi akun dan batas penggunaan; tombol ini tidak memulai tugas otomatis. Gunakan **Start automation** di **Accounts** untuk menjalankan tugas.
 
 ## Memantau hasil
 
-- **Overview** — Klik salah satu angka untuk menampilkan grafik tugas selesai, percobaan Like atau Follow, serta tugas yang dilewati atau kedaluwarsa. Pilih periode 3 atau 7 hari.
-- **Activity** — Gunakan filter untuk memeriksa status tugas per akun. **Task Cleared** belum berarti pembayaran diterima. Periksa pembayaran akhir di PR.SOCIAL.
-- **Settings** — Sesuaikan jumlah browser yang berjalan bersamaan, penggunaan memori, dan perilaku aplikasi saat jendela ditutup.
+- **Overview** adalah ringkasan aktivitas. Klik angka di bagian atas untuk mengganti grafik; pilih rentang tiga atau tujuh hari.
+- **Activity** menampilkan riwayat dan status tugas. **Task Cleared** berarti tugas telah diproses, tetapi belum tentu dibayar. Periksa pembayaran akhir di PR.SOCIAL.
+- **Settings** berisi pengaturan aplikasi, termasuk jumlah jendela browser dan pilihan tetap berjalan saat jendela ditutup.
 
 ## Pertanyaan umum
 
 ### Bagaimana cara memperbarui aplikasi?
 
-Mulai v0.1.1, SociaTa memeriksa pembaruan saat dibuka dan mengunduh versi baru secara otomatis. Setelah tugas selesai, hentikan sinkronisasi dan automation. Buka **License** lalu klik **Ready to install**. Jika pembaruan gagal, unduh installer dari [rilis terbaru](https://github.com/rynnfrds/SociaTa-Product/releases/latest).
+Mulai v0.1.1, SociaTa memeriksa pembaruan saat dibuka. Saat tombol **Ready to install** muncul di **License**, selesaikan tugas yang sedang berjalan dan hentikan sinkronisasi serta automation, lalu klik tombol tersebut. Jika pembaruan gagal, unduh installer dari [rilis terbaru](https://github.com/rynnfrds/SociaTa-Product/releases/latest).
+
+Jika Anda masih memakai v0.1.0, keluar dari SociaTa terlebih dahulu, termasuk melalui ikon aplikasi di area notifikasi dekat jam komputer, lalu pasang v0.1.1 secara manual satu kali.
 
 ### Bagaimana cara membeli atau memperpanjang lisensi?
 
-Buka **License** untuk melihat harga, durasi, dan batas setiap paket. Gunakan **Buy license** atau **Renew license** jika tersedia. Jika tombol pembelian tidak muncul, hubungi penjual untuk memperoleh kode. Paket Rp0 juga memerlukan kode aktivasi.
+Buka **License** untuk melihat pilihan paket. Gunakan **Buy license** atau **Renew license** jika tombolnya tersedia. Jika tidak ada tombol pembelian, hubungi penjual untuk menanyakan cara mendapatkan atau memperpanjang lisensi.
 
 ### Bagaimana jika pindah komputer?
 
-Simpan kode melalui **Copy license key** sebelum meninggalkan komputer lama. Di komputer baru, buka **License**, masukkan kode, lalu pilih **Transfer to this device**. Jika batas perangkat tercapai, akses perangkat yang paling lama terhubung akan dipindahkan. Perhatikan masa tunggu yang tertera. Riwayat lokal dan sesi Instagram tetap berada di komputer lama.
+Simpan kode melalui **Copy license key** sebelum meninggalkan komputer lama. Di komputer baru, buka **License**, masukkan kode, lalu pilih **Transfer to this device**. Jika batas perangkat tercapai, akses perangkat yang paling lama terhubung akan dipindahkan. Transfer dapat memiliki masa tunggu. Riwayat dan sesi Instagram tidak ikut pindah; Anda perlu masuk lagi di komputer baru.
 
 ### Mengapa aplikasi hanya bisa dibaca?
 
@@ -63,6 +108,6 @@ Periksa status di **License**. Pastikan komputer terhubung ke internet dan klik 
 
 ## Bantuan dan privasi
 
-Gunakan tombol **Support** di **License** jika tersedia, atau hubungi penjual. Sertakan versi aplikasi, sistem operasi, langkah sebelum masalah muncul, dan pesan kesalahan. Tutupi data pribadi pada tangkapan layar. Jangan bagikan kata sandi, kode lisensi, Worker key, cookie, atau data sesi.
+Gunakan tombol **Support** di **License** jika tersedia, atau hubungi penjual. Jelaskan masalah, versi aplikasi, jenis komputer, dan pesan kesalahan yang muncul. Tutupi data pribadi pada tangkapan layar. Jangan bagikan kata sandi, kode lisensi, Worker key, atau data sesi masuk.
 
 Gunakan hanya akun yang kamu miliki atau berwenang kelola. Patuhi ketentuan Instagram dan PR.SOCIAL. Penggunaan otomatisasi dapat menyebabkan pembatasan akun.
