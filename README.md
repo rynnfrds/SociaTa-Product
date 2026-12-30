@@ -4,8 +4,6 @@
 <h2 id="bahasa-indonesia">Bahasa Indonesia</h2>
 <p align="center">Kelola akun Instagram, pantau tugas PR.SOCIAL, dan tinjau aktivitas dari satu aplikasi desktop.</p>
 <p align="center">
-  <a href="https://github.com/rynnfrds/SociaTa-Product/releases/download/v0.1.6/SociaTa-0.1.6-x64.exe"><strong>Unduh untuk Windows x64</strong></a> ·
-  <a href="https://github.com/rynnfrds/SociaTa-Product/releases/download/v0.1.6/SociaTa-0.1.6-x86_64.AppImage"><strong>Unduh untuk Linux x86_64</strong></a> ·
   <a href="https://github.com/rynnfrds/SociaTa-Product/releases/latest">Rilis terbaru</a>
 </p>
 
@@ -24,23 +22,25 @@ SociaTa membantu mengelola tugas Like dan Follow PR.SOCIAL untuk akun Instagram 
 
 ## 1. Unduh dan buka aplikasi
 
+Buka **Rilis terbaru**, lalu pilih satu berkas di bagian **Assets** sesuai sistem operasi Anda.
+
 ### Windows
 
-1. Klik **Unduh untuk Windows** di bagian atas halaman ini.
+1. Pilih installer `.exe`.
 2. Buka file yang selesai diunduh dan ikuti petunjuk pemasangan.
 3. Buka SociaTa dari komputer Anda.
 
-Windows mungkin menampilkan peringatan penerbit tidak dikenal karena installer v0.1.6 belum memiliki tanda tangan digital. Pastikan Anda mengunduhnya dari [halaman rilis resmi SociaTa](https://github.com/rynnfrds/SociaTa-Product/releases).
+Windows mungkin menampilkan peringatan penerbit tidak dikenal karena installer belum memiliki tanda tangan digital. Pastikan Anda mengunduhnya dari [halaman rilis resmi SociaTa](https://github.com/rynnfrds/SociaTa-Product/releases).
 
 ### Linux
 
-1. Klik **Unduh untuk Linux** di bagian atas halaman ini.
+1. Pilih berkas `.AppImage`.
 2. Simpan file di folder yang dapat Anda ubah, misalnya **Downloads**.
-3. Buka terminal di folder tersebut, lalu jalankan perintah berikut:
+3. Buka terminal di folder tersebut, lalu jalankan perintah berikut dengan mengganti `<versi>` sesuai nama berkas:
 
 ```sh
-chmod +x SociaTa-0.1.6-x86_64.AppImage
-./SociaTa-0.1.6-x86_64.AppImage
+chmod +x "SociaTa-<versi>-x86_64.AppImage"
+./"SociaTa-<versi>-x86_64.AppImage"
 ```
 
 Anda hanya perlu mengunduh satu file untuk sistem operasi Anda; file lain di halaman rilis tidak perlu dibuka.
@@ -57,13 +57,13 @@ Masa aktif lisensi dimulai saat pertama kali diaktifkan. Simpan kode lisensi di 
 
 1. Buka menu **Settings**.
 2. Masukkan Worker key PR.SOCIAL Anda pada kolom yang tersedia. Kode ini biasanya diawali `prsa_`.
-3. Klik **Connect**. Jika ingin menyimpan kode di komputer pribadi, centang **Remember key using system keyring** sebelum menghubungkan.
+3. Klik **Connect**. Jika ingin menyimpan kode di komputer pribadi, centang **Remember key** sebelum menghubungkan.
 
 Worker key berbeda dari kata sandi Instagram dan kode lisensi SociaTa. Jangan bagikan kode ini kepada orang lain.
 
 ## 4. Tambahkan akun Instagram
 
-1. Buka menu **Accounts**, lalu klik **Link account**.
+1. Buka menu **Automation**, lalu klik **Link account**.
 2. Masukkan nama pengguna Instagram tanpa tanda `@`, lalu pilih **Link account**.
 3. Pada akun yang muncul, klik **Sign in**. Masuk ke Instagram di jendela yang terbuka.
 4. Kembali ke SociaTa. Status **Saved session** berarti sesi masuk tersimpan di komputer tersebut.
@@ -72,7 +72,7 @@ Tambahkan akun lain dengan cara yang sama sesuai batas paket Anda. Akun yang ter
 
 ## 5. Jalankan tugas
 
-1. Di menu **Accounts**, pilih tugas **Like**, **Follow**, atau keduanya pada setiap akun.
+1. Di menu **Automation**, pilih tugas **Like**, **Follow**, atau keduanya pada setiap akun.
 2. Jika muncul **Confirm with first like**, ikuti petunjuknya untuk mengonfirmasi akun sebelum menjalankan tugas Follow.
 3. Atur waktu tunggu antartugas dalam detik. Misalnya, `300` berarti lima menit.
 4. Klik **Start automation** untuk mulai. Tugas menunggu pesanan yang tersedia dan batas waktu akun.
@@ -80,13 +80,26 @@ Tambahkan akun lain dengan cara yang sama sesuai batas paket Anda. Akun yang ter
 
 ![Accounts SociaTa dengan pengaturan jeda, pilihan Like dan Follow, serta status sesi tiga akun contoh](accounts.png)
 
-**Start sync** memperbarui informasi akun dan batas penggunaan; tombol ini tidak memulai tugas otomatis. Gunakan **Start automation** di **Accounts** untuk menjalankan tugas.
+**Start sync** memperbarui informasi akun dan batas penggunaan; tombol ini tidak memulai tugas otomatis. Gunakan **Start automation** di **Automation** untuk menjalankan tugas.
 
 ## Memantau hasil
 
-- **Overview** adalah ringkasan aktivitas. Klik angka di bagian atas untuk mengganti grafik; pilih rentang tiga atau tujuh hari.
+- **Dashboard** adalah ringkasan aktivitas. Klik angka di bagian atas untuk mengganti grafik; pilih rentang tiga atau tujuh hari.
 - **Activity** menampilkan riwayat dan status tugas. **Task Cleared** berarti tugas telah diproses, tetapi belum tentu dibayar. Periksa pembayaran akhir di PR.SOCIAL.
-- **Settings** berisi pengaturan aplikasi, termasuk jumlah jendela browser dan pilihan tetap berjalan saat jendela ditutup.
+- **Kesehatan akun:** lihat status di **Automation**. Buka daftar akun bermasalah di **Dashboard** untuk melihat penyebabnya dan membuka akun di Instagram. Aktifkan notifikasi di **Settings** untuk mendapat pemberitahuan saat masalah baru muncul atau berubah.
+- **Ringkasan sesi dan tray:** pantau durasi, jumlah tugas berhasil dan gagal, serta persentase keberhasilan. Menu tray menampilkan statistik 12 jam terakhir dan jumlah tugas yang menunggu tinjauan.
+- **Laporan:** buka **Reports** dari **Dashboard** atau **Activity**. Pilih satu akun atau semua akun dan rentang tanggal (UTC) untuk melihat statistik harian dan penyebab kegagalan. Ekspor statistik atau aktivitas yang masih tersimpan ke CSV. Statistik per akun dimulai dari riwayat yang masih tersedia saat memperbarui aplikasi.
+
+## Atur akun dan tampilan
+
+- Di **Automation**, klik nama akun untuk menambahkan catatan, mengatur grup, atau membuka statistik akun. Gunakan filter grup untuk memusatkan perhatian pada akun tertentu.
+- Di **Settings → Appearance**, pilih tema **Editorial** atau **Grid**, atur warna terang, gelap, atau ikuti sistem, dan aktifkan **Compact mode** untuk menampilkan lebih banyak baris.
+
+## Cadangkan dan pulihkan data
+
+Di **Settings → Backup and restore**, pilih **Save backup** untuk menyimpan pengaturan, grup, catatan, dan statistik ke berkas JSON tanpa enkripsi. Simpan berkas di tempat aman. Cadangan tidak menyertakan kunci, cookie, sesi login, atau log aktivitas.
+
+Jeda sinkronisasi dan selesaikan tugas aktif sebelum memilih **Restore backup**. Pemulihan mengganti pengaturan dan catatan yang cocok, serta hanya menambahkan statistik untuk tanggal yang belum ada.
 
 ## Penggunaan RAM
 
@@ -99,24 +112,9 @@ Di **Settings → Instagram browser**, Anda bisa mengatur:
 | **Low memory mode** | Pilihan awal untuk komputer dengan RAM terbatas. SociaTa memakai satu slot browser dan menutup browser latar belakang yang menganggur setelah 5 detik. Akun dapat menunggu giliran lebih lama. |
 | **Concurrent browser slots** | Jumlah browser Instagram yang boleh bekerja bersamaan ketika mode hemat RAM mati. Mulai dari satu slot jika komputer terasa berat. |
 | **Close idle browsers after (seconds)** | Jeda sebelum browser latar belakang yang menganggur ditutup. Jeda lebih singkat membantu membebaskan RAM lebih cepat. |
-| **Memory budget for new browsers (MiB)** | Ambang untuk membuka browser Instagram baru. Setelan awal 1.024 MiB (sekitar 1 GB). Ini bukan batas total RAM dan tidak menghentikan tugas yang sedang berjalan. |
+| **Memory budget for new browsers (MiB)** | Ambang untuk membuka browser Instagram baru. Setelan awal 4.096 MiB (4 GiB). Ini bukan batas total RAM dan tidak menghentikan tugas yang sedang berjalan. |
 
 Jeda automation sebelum mengubah mode hemat RAM, slot, atau waktu tutup browser. Tutup jendela Instagram yang Anda buka jika sudah selesai memantau. Jika **Keep running in the system tray when closed** aktif, menutup dashboard tetap membiarkan SociaTa berjalan di area notifikasi.
-
-### Benchmark RAM Windows
-
-Pengukuran dilakukan pada 29 Desember 2026 dengan SociaTa v0.1.2 dan Electron 43.10.1 di Windows 11 Pro (build 22621). Simulasi memakai 20 akun sintetis, halaman Instagram lokal, dan respons PR.SOCIAL tiruan. Otomatisasi menjalankan tugas Like bergantian dengan jeda satu detik. Mode normal memakai dua slot browser, sedangkan Low memory mode memakai satu slot dan menutup browser latar belakang setelah lima detik menganggur.
-
-| Kondisi | Mode normal | Low memory mode |
-| --- | ---: | ---: |
-| Dashboard terbuka, otomatisasi belum berjalan, 0 browser Instagram | 341 MiB | 379 MiB |
-| Dashboard terbuka, awal otomatisasi, 1 browser Instagram | 459 MiB | 488 MiB |
-| Dashboard terbuka, otomatisasi berjalan, 2 browser Instagram | 583 MiB pada putaran awal, 587 MiB sebelum dashboard ditutup | — |
-| Dashboard ditutup ke tray, otomatisasi tetap berjalan | 495–499 MiB | 389–396 MiB |
-
-Saat berjalan di tray, Low memory mode menghemat sekitar **100 MiB (21%)** dalam simulasi ini. Jumlah tugas selesai tetap bertambah setelah dashboard ditutup, baik di mode normal maupun Low memory mode.
-
-Angka di atas menjumlahkan *working set* semua proses Electron milik SociaTa. Halaman Instagram asli dapat memakai RAM berbeda. Nilai kolom **Memory** di Task Manager juga dapat berbeda karena Windows dapat menampilkan *private working set*.
 
 ## Pertanyaan umum
 
@@ -132,7 +130,7 @@ Buka **License** untuk melihat pilihan paket. Gunakan **Buy license** atau **Ren
 
 ### Bagaimana jika pindah komputer?
 
-Simpan kode melalui **Copy license key** sebelum meninggalkan komputer lama. Di komputer baru, buka **License**, masukkan kode, lalu pilih **Transfer to this device**. Jika batas perangkat tercapai, akses perangkat yang paling lama terhubung akan dipindahkan. Transfer dapat memiliki masa tunggu. Riwayat dan sesi Instagram tidak ikut pindah; Anda perlu masuk lagi di komputer baru.
+Simpan kode melalui **Copy license key** sebelum meninggalkan komputer lama. Di komputer baru, buka **License**, masukkan kode, lalu pilih **Transfer to this device**. Jika batas perangkat tercapai, akses perangkat yang paling lama terhubung akan dipindahkan. Transfer dapat memiliki masa tunggu. Pindahkan pengaturan, grup, catatan, dan statistik dengan cadangan. Masuk kembali ke Instagram di komputer baru.
 
 ### Mengapa aplikasi hanya bisa dibaca?
 
@@ -142,7 +140,7 @@ Periksa status di **License**. Pastikan komputer terhubung ke internet dan klik 
 
 Gunakan tombol **Support** di **License** jika tersedia, atau hubungi penjual. Jelaskan masalah, versi aplikasi, jenis komputer, dan pesan kesalahan yang muncul. Tutupi data pribadi pada tangkapan layar. Jangan bagikan kata sandi, kode lisensi, Worker key, atau data sesi masuk.
 
-Gunakan hanya akun yang kamu miliki atau berwenang kelola. Patuhi ketentuan Instagram dan PR.SOCIAL. Penggunaan otomatisasi dapat menyebabkan pembatasan akun.
+Gunakan hanya akun yang Anda miliki atau berwenang kelola. Patuhi ketentuan Instagram dan PR.SOCIAL. Penggunaan otomatisasi dapat menyebabkan pembatasan akun.
 
 ---
 
@@ -150,7 +148,7 @@ Gunakan hanya akun yang kamu miliki atau berwenang kelola. Patuhi ketentuan Inst
 
 SociaTa is a desktop app for managing PR.SOCIAL Instagram tasks, monitoring accounts, and reviewing activity.
 
-**Download:** [Windows 64-bit](https://github.com/rynnfrds/SociaTa-Product/releases/download/v0.1.6/SociaTa-0.1.6-x64.exe) · [Linux x86_64](https://github.com/rynnfrds/SociaTa-Product/releases/download/v0.1.6/SociaTa-0.1.6-x86_64.AppImage) · [Latest release](https://github.com/rynnfrds/SociaTa-Product/releases/latest)
+**[Latest release](https://github.com/rynnfrds/SociaTa-Product/releases/latest)**
 
 The screenshots above use example accounts and activity.
 
@@ -160,13 +158,15 @@ You need a Windows 64-bit or Linux x86_64 computer, an internet connection, a PR
 
 ### 1. Install and open SociaTa
 
-**Windows:** Download the Windows file above, open it, and follow the installation instructions. Windows may show an unknown publisher warning because the v0.1.6 installer is not digitally signed. Download only from the [official release page](https://github.com/rynnfrds/SociaTa-Product/releases).
+Open **Latest release** and choose one file under **Assets** for your operating system.
 
-**Linux:** Download the AppImage to a writable folder such as Downloads. Open a terminal in that folder and run:
+**Windows:** Download the `.exe` installer, open it, and follow the installation instructions. Windows may show an unknown publisher warning because the installer is not digitally signed. Download only from the [official release page](https://github.com/rynnfrds/SociaTa-Product/releases).
+
+**Linux:** Download the AppImage to a writable folder such as Downloads. Open a terminal in that folder and run the following, replacing `<version>` with the version in the filename:
 
 ```sh
-chmod +x SociaTa-0.1.6-x86_64.AppImage
-./SociaTa-0.1.6-x86_64.AppImage
+chmod +x "SociaTa-<version>-x86_64.AppImage"
+./"SociaTa-<version>-x86_64.AppImage"
 ```
 
 Download only the file for your operating system. You do not need to open the other release files.
@@ -177,11 +177,11 @@ Open **License**, enter the license key supplied by the seller, and click **Acti
 
 ### 3. Connect PR.SOCIAL
 
-Open **Settings**, enter your PR.SOCIAL Worker key (usually beginning with `prsa_`), and click **Connect**. On a personal computer, select **Remember key using system keyring** before connecting if you want to save it. The Worker key is different from your Instagram password and SociaTa license key; do not share it.
+Open **Settings**, enter your PR.SOCIAL Worker key (usually beginning with `prsa_`), and click **Connect**. On a personal computer, select **Remember key** before connecting if you want to save it. The Worker key is different from your Instagram password and SociaTa license key; do not share it.
 
 ### 4. Add Instagram accounts
 
-1. Open **Accounts** and click **Link account**.
+1. Open **Automation** and click **Link account**.
 2. Enter the Instagram username without `@`, then select **Link account**.
 3. Click **Sign in** for the account and sign in through the Instagram window.
 4. Return to SociaTa. **Saved session** means the sign-in session is saved on this computer.
@@ -190,19 +190,32 @@ Repeat for other accounts within your plan limit. An account linked through the 
 
 ### 5. Run tasks
 
-1. Under **Accounts**, select **Like**, **Follow**, or both for each account.
+1. Under **Automation**, select **Like**, **Follow**, or both for each account.
 2. If **Confirm with first like** appears, follow its instructions before running Follow tasks.
 3. Set the minimum wait between tasks in seconds. For example, `300` means five minutes.
 4. Click **Start automation**. Tasks wait for available orders and account cooldowns.
 5. Click **Pause all** to pause. Use **Open Instagram** to open the account window and watch the process.
 
-**Start sync** refreshes account information and limits; it does not start automated tasks. Use **Start automation** in **Accounts** for that.
+**Start sync** refreshes account information and limits; it does not start automated tasks. Use **Start automation** in **Automation** for that.
 
 ### Check your results
 
 - **Overview:** Select a number to change the chart and choose a three- or seven-day period.
 - **Activity:** Review task history and status. **Task Cleared** does not necessarily mean payment was received. Check final payments in PR.SOCIAL.
-- **Settings:** Adjust application preferences, including browser slots and whether the app stays open when its window closes.
+- **Account health:** Check each account in **Automation**. Open the problem accounts list in **Dashboard** to see what needs attention and open the account in Instagram. Enable notifications in **Settings** to be alerted when an issue appears or changes.
+- **Session summary and tray:** Track elapsed time, successful and failed tasks, and the success rate. The tray menu shows results for the last 12 hours and the number of pending reviews.
+- **Reports:** Open **Reports** from **Dashboard** or **Activity**. Select one or all accounts and a custom date range (UTC) to see daily statistics and failure reasons. Export statistics or retained activity to CSV. Per-account statistics start with the history available when you update.
+
+### Organize accounts and customize the app
+
+- In **Automation**, click an account name to add notes, assign a group, or view account statistics. Use the group filter to focus on specific accounts.
+- In **Settings → Appearance**, choose **Editorial** or **Grid**, select light, dark, or system colors, and enable **Compact mode** to fit more rows on screen.
+
+### Back up and restore data
+
+In **Settings → Backup and restore**, select **Save backup** to save settings, groups, notes, and statistics to an unencrypted JSON file. Store it securely. Backups exclude keys, cookies, sign-in sessions, and activity logs.
+
+Pause sync and finish active tasks before selecting **Restore backup**. Restoring replaces matching settings and notes and only adds statistics for missing dates.
 
 ### RAM usage
 
@@ -215,24 +228,9 @@ Under **Settings → Instagram browser**, you can adjust:
 | **Low memory mode** | A good starting point for computers with limited RAM. SociaTa uses one browser slot and closes idle background browsers after 5 seconds. Accounts may wait longer for their turn. |
 | **Concurrent browser slots** | How many Instagram browsers can work at once when Low memory mode is off. Start with one if your computer feels slow. |
 | **Close idle browsers after (seconds)** | How long an idle background browser stays open. A shorter wait can free RAM sooner. |
-| **Memory budget for new browsers (MiB)** | The threshold for opening a new Instagram browser. The default is 1,024 MiB (about 1 GB). This is not a total RAM cap and does not stop running tasks. |
+| **Memory budget for new browsers (MiB)** | The threshold for opening a new Instagram browser. The default is 4,096 MiB (4 GiB). This is not a total RAM cap and does not stop running tasks. |
 
 Pause automation before changing Low memory mode, slot count, or idle timeout. Close Instagram windows you opened when you are done watching them. If **Keep running in the system tray when closed** is on, SociaTa keeps running in the notification area after you close the dashboard.
-
-### Windows RAM benchmark
-
-The benchmark ran on December 29, 2026 with SociaTa v0.1.2 and Electron 43.10.1 on Windows 11 Pro (build 22621). It used 20 synthetic accounts, local Instagram fixtures, and mocked PR.SOCIAL responses. Automation rotated through Like tasks with a one-second gap. Normal mode used two browser slots. Low memory mode used one slot and closed idle background browsers after five seconds.
-
-| Scenario | Normal mode | Low memory mode |
-| --- | ---: | ---: |
-| Dashboard open, automation off, 0 Instagram browsers | 341 MiB | 379 MiB |
-| Dashboard open, automation starting, 1 Instagram browser | 459 MiB | 488 MiB |
-| Dashboard open, automation running, 2 Instagram browsers | 583 MiB in the first pass, 587 MiB before closing the dashboard | — |
-| Dashboard closed to tray, automation still running | 495–499 MiB | 389–396 MiB |
-
-In the tray, Low memory mode saved about **100 MiB (21%)** in this simulation. The completed task count kept increasing after the dashboard closed in both modes.
-
-The figures add up the working sets of all SociaTa Electron processes. Live Instagram pages can use a different amount of RAM. Task Manager may also display a different number if the **Memory** column reports private working set.
 
 ### Frequently asked questions
 
@@ -240,7 +238,7 @@ The figures add up the working sets of all SociaTa Electron processes. Live Inst
 
 **How do I buy or renew a license?** Open **License** to see available plans. Use **Buy license** or **Renew license** if available; otherwise contact the seller.
 
-**How do I move to another computer?** Save your key using **Copy license key** on the old computer. On the new computer, open **License**, enter the key, and select **Transfer to this device**. If the device limit is reached, access is moved from the longest-linked device. A waiting period may apply. Local history and Instagram sessions do not transfer; sign in again on the new computer.
+**How do I move to another computer?** Save your key using **Copy license key** on the old computer. On the new computer, open **License**, enter the key, and select **Transfer to this device**. If the device limit is reached, access is moved from the longest-linked device. A waiting period may apply. Use a backup to move settings, groups, notes, and statistics. Sign in to Instagram again on the new computer.
 
 **Why is the app read-only?** Check **License**, connect to the internet, and click **Refresh license**. If your license has expired, renew it to run tasks again.
 
