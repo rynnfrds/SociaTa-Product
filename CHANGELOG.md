@@ -4,7 +4,7 @@
 
 ## Bahasa Indonesia
 
-### v0.1.5 · Dalam pengembangan, belum dirilis
+### [v0.1.5](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.5) · Windows dan Linux
 
 - Riwayat lokal menyimpan 200 aktivitas selesai terbaru. Saat pertama dibuka setelah pembaruan, SociaTa merangkum riwayat yang masih tersedia di latar belakang. Otomatisasi menunggu proses ini selesai.
 - Menghapus riwayat di Pengaturan tetap mempertahankan statistik dasbor, tugas aktif, dan antrean tinjauan. Aktivitas terbaru mengikuti catatan yang tersisa.
@@ -23,7 +23,7 @@
 
 ## English
 
-### v0.1.5 · In development, unreleased
+### [v0.1.5](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.5) · Windows and Linux
 
 - Local history keeps the latest 200 finished activities. On first launch after updating, SociaTa summarizes available records in the background. Automation waits until this finishes.
 - Clearing history in Settings preserves dashboard statistics, active tasks and pending reviews. Recent activity reflects the remaining records.
