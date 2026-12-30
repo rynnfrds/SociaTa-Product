@@ -4,8 +4,8 @@
 <h2 id="bahasa-indonesia">Bahasa Indonesia</h2>
 <p align="center">Kelola akun Instagram, pantau tugas PR.SOCIAL, dan tinjau aktivitas dari satu aplikasi desktop.</p>
 <p align="center">
-  <a href="https://github.com/rynnfrds/SociaTa-Product/releases/download/v0.1.1/SociaTa-0.1.1-x64.exe"><strong>Unduh untuk Windows x64</strong></a> ·
-  <a href="https://github.com/rynnfrds/SociaTa-Product/releases/download/v0.1.1/SociaTa-0.1.1-x86_64.AppImage"><strong>Unduh untuk Linux x86_64</strong></a> ·
+  <a href="https://github.com/rynnfrds/SociaTa-Product/releases/download/v0.1.6/SociaTa-0.1.6-x64.exe"><strong>Unduh untuk Windows x64</strong></a> ·
+  <a href="https://github.com/rynnfrds/SociaTa-Product/releases/download/v0.1.6/SociaTa-0.1.6-x86_64.AppImage"><strong>Unduh untuk Linux x86_64</strong></a> ·
   <a href="https://github.com/rynnfrds/SociaTa-Product/releases/latest">Rilis terbaru</a>
 </p>
 
@@ -30,7 +30,7 @@ SociaTa membantu mengelola tugas Like dan Follow PR.SOCIAL untuk akun Instagram 
 2. Buka file yang selesai diunduh dan ikuti petunjuk pemasangan.
 3. Buka SociaTa dari komputer Anda.
 
-Windows mungkin menampilkan peringatan penerbit tidak dikenal karena installer v0.1.1 belum memiliki tanda tangan digital. Pastikan Anda mengunduhnya dari [halaman rilis resmi SociaTa](https://github.com/rynnfrds/SociaTa-Product/releases).
+Windows mungkin menampilkan peringatan penerbit tidak dikenal karena installer v0.1.6 belum memiliki tanda tangan digital. Pastikan Anda mengunduhnya dari [halaman rilis resmi SociaTa](https://github.com/rynnfrds/SociaTa-Product/releases).
 
 ### Linux
 
@@ -39,8 +39,8 @@ Windows mungkin menampilkan peringatan penerbit tidak dikenal karena installer v
 3. Buka terminal di folder tersebut, lalu jalankan perintah berikut:
 
 ```sh
-chmod +x SociaTa-0.1.1-x86_64.AppImage
-./SociaTa-0.1.1-x86_64.AppImage
+chmod +x SociaTa-0.1.6-x86_64.AppImage
+./SociaTa-0.1.6-x86_64.AppImage
 ```
 
 Anda hanya perlu mengunduh satu file untuk sistem operasi Anda; file lain di halaman rilis tidak perlu dibuka.
@@ -150,7 +150,7 @@ Gunakan hanya akun yang kamu miliki atau berwenang kelola. Patuhi ketentuan Inst
 
 SociaTa is a desktop app for managing PR.SOCIAL Instagram tasks, monitoring accounts, and reviewing activity.
 
-**Download:** [Windows 64-bit](https://github.com/rynnfrds/SociaTa-Product/releases/download/v0.1.1/SociaTa-0.1.1-x64.exe) · [Linux x86_64](https://github.com/rynnfrds/SociaTa-Product/releases/download/v0.1.1/SociaTa-0.1.1-x86_64.AppImage) · [Latest release](https://github.com/rynnfrds/SociaTa-Product/releases/latest)
+**Download:** [Windows 64-bit](https://github.com/rynnfrds/SociaTa-Product/releases/download/v0.1.6/SociaTa-0.1.6-x64.exe) · [Linux x86_64](https://github.com/rynnfrds/SociaTa-Product/releases/download/v0.1.6/SociaTa-0.1.6-x86_64.AppImage) · [Latest release](https://github.com/rynnfrds/SociaTa-Product/releases/latest)
 
 The screenshots above use example accounts and activity.
 
@@ -160,13 +160,13 @@ You need a Windows 64-bit or Linux x86_64 computer, an internet connection, a PR
 
 ### 1. Install and open SociaTa
 
-**Windows:** Download the Windows file above, open it, and follow the installation instructions. Windows may show an unknown publisher warning because the v0.1.1 installer is not digitally signed. Download only from the [official release page](https://github.com/rynnfrds/SociaTa-Product/releases).
+**Windows:** Download the Windows file above, open it, and follow the installation instructions. Windows may show an unknown publisher warning because the v0.1.6 installer is not digitally signed. Download only from the [official release page](https://github.com/rynnfrds/SociaTa-Product/releases).
 
 **Linux:** Download the AppImage to a writable folder such as Downloads. Open a terminal in that folder and run:
 
 ```sh
-chmod +x SociaTa-0.1.1-x86_64.AppImage
-./SociaTa-0.1.1-x86_64.AppImage
+chmod +x SociaTa-0.1.6-x86_64.AppImage
+./SociaTa-0.1.6-x86_64.AppImage
 ```
 
 Download only the file for your operating system. You do not need to open the other release files.

@@ -4,6 +4,16 @@
 
 ## Bahasa Indonesia
 
+### [v0.1.6](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.6) · Windows dan Linux
+
+- **Kesehatan akun:** lihat status tiap akun dan penyebab gangguan. Buka Instagram langsung dari daftar akun bermasalah atau gangguan terakhir. Notifikasi muncul saat masalah baru terdeteksi atau penyebabnya berubah.
+- **Ringkasan sesi:** pantau durasi, jumlah tugas berhasil dan gagal, serta persentase keberhasilan. Menu tray menampilkan statistik 12 jam terakhir dan jumlah tugas yang menunggu tinjauan.
+- **Laporan:** pilih satu akun atau semua akun dan rentang tanggal UTC untuk melihat hasil harian dan rincian penyebab kegagalan. Ekspor statistik atau aktivitas yang masih tersedia ke CSV. Statistik per akun dimulai dari riwayat yang tersisa saat pembaruan. Total historis seluruh akun tetap tersimpan.
+- **Otomatisasi:** tab Akun berganti nama. Klik nama akun untuk menulis catatan, mengatur grup, atau melihat statistik. Gunakan filter grup untuk memilih akun lintas halaman.
+- **Tampilan:** Editorial menjadi tema awal. Grid menghadirkan kembali bilah samping, ikon, kartu dan ilustrasi lama. Pilih terang, gelap, atau ikuti sistem. Aktifkan mode ringkas di bagian bawah Tampilan untuk memuat lebih banyak baris.
+- **Dasbor dan aktivitas:** tombol menyesuaikan lebar baris, garis bawah panel sinkronisasi tetap terlihat, judul kolom rata tengah, dan status berhasil berwarna hijau. Status bermasalah atau dilewati berwarna merah. Tipografi, label dan urutan tombol diperbarui.
+- **Cadangkan dan pulihkan:** JSON tanpa enkripsi berisi pengaturan, grup, catatan dan statistik. Kunci, cookie, sesi login dan log aktivitas tidak disertakan. Pemulihan mengganti pengaturan dan catatan yang cocok, serta menambahkan statistik hanya untuk tanggal yang belum ada. Simpan berkas di tempat aman.
+
 ### [v0.1.5](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.5) · Windows dan Linux
 
 - Riwayat lokal menyimpan 200 aktivitas selesai terbaru. Saat pertama dibuka setelah pembaruan, SociaTa merangkum riwayat yang masih tersedia di latar belakang. Otomatisasi menunggu proses ini selesai.
@@ -22,6 +32,16 @@
 - Riwayat aktivitas mendukung gulir berkelanjutan serta filter akun, status, dan tanggal.
 
 ## English
+
+### [v0.1.6](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.6) · Windows and Linux
+
+- **Account health:** see each account’s status and what needs attention. Open Instagram directly from the problem accounts list or the latest interruption. Notifications alert you when an issue appears or changes.
+- **Session summary:** track elapsed time, successful and failed tasks, and the success rate. The tray menu shows results for the last 12 hours and pending reviews.
+- **Reports:** choose one or all accounts and a custom UTC date range to see daily results and a breakdown of failure reasons. Export statistics or retained activity to CSV. Per-account statistics start with the history available at upgrade time. Existing global totals are preserved.
+- **Automation:** the Accounts tab has a new name. Click an account name to add notes, assign a group or view statistics. Filter by group to select accounts across pages.
+- **Appearance:** Editorial is the default theme. Grid brings back the original sidebar, icons, cards and illustration. Choose light, dark or system colors. Enable compact mode at the bottom of Appearance to fit more rows.
+- **Dashboard and activity:** buttons fill each row as the window resizes, the sync panel keeps its bottom border and table headings are centered. Successful outcomes appear in green and problems or skipped tasks in red. Typography, labels and button order have been updated.
+- **Backup and restore:** unencrypted JSON includes settings, groups, notes and statistics. Keys, cookies, login sessions and activity logs are excluded. Restoring replaces matching settings and notes and adds statistics only for missing dates. Store backups securely.
 
 ### [v0.1.5](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.5) · Windows and Linux
 
