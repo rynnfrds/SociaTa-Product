@@ -7,7 +7,7 @@
   <a href="https://github.com/rynnfrds/SociaTa-Product/releases/latest">Rilis terbaru</a>
 </p>
 
-![Overview SociaTa dengan grafik tugas harian selama tujuh hari dan ringkasan 12 jam terakhir](overview.png)
+![Dasbor SociaTa dalam tema Editorial, dengan ringkasan sesi, grafik tujuh hari, dan aktivitas terbaru](overview.png)
 
 *Semua tangkapan layar menggunakan akun dan aktivitas contoh.*
 
@@ -78,7 +78,7 @@ Tambahkan akun lain dengan cara yang sama sesuai batas paket Anda. Akun yang ter
 4. Klik **Start automation** untuk mulai. Tugas menunggu pesanan yang tersedia dan batas waktu akun.
 5. Klik **Pause all** untuk menghentikan sementara. Klik **Open Instagram** jika ingin membuka jendela akun dan melihat prosesnya.
 
-![Accounts SociaTa dengan pengaturan jeda, pilihan Like dan Follow, serta status sesi tiga akun contoh](accounts.png)
+![Tab Otomatisasi dengan filter Grup, kesehatan akun, dan pilihan Suka serta Ikuti](accounts.png)
 
 **Start sync** memperbarui informasi akun dan batas penggunaan; tombol ini tidak memulai tugas otomatis. Gunakan **Start automation** di **Automation** untuk menjalankan tugas.
 
@@ -90,6 +90,8 @@ Tambahkan akun lain dengan cara yang sama sesuai batas paket Anda. Akun yang ter
 - **Ringkasan sesi dan tray:** pantau durasi, jumlah tugas berhasil dan gagal, serta persentase keberhasilan. Menu tray menampilkan statistik 12 jam terakhir dan jumlah tugas yang menunggu tinjauan.
 - **Laporan:** buka **Reports** dari **Dashboard** atau **Activity**. Pilih satu akun atau semua akun dan rentang tanggal (UTC) untuk melihat statistik harian dan penyebab kegagalan. Ekspor statistik atau aktivitas yang masih tersimpan ke CSV. Statistik per akun dimulai dari riwayat yang masih tersedia saat memperbarui aplikasi.
 
+![Laporan per akun dengan rentang tanggal, rincian kegagalan, dan tombol Ekspor CSV](reports.png)
+
 ## Atur akun dan tampilan
 
 ### Kelompokkan akun Instagram
@@ -100,9 +102,13 @@ Tambahkan akun lain dengan cara yang sama sesuai batas paket Anda. Akun yang ter
 
 Pilih nama grup dari filter **Grup / Group** di atas tabel untuk menampilkan akun dalam grup itu. Pilih **Semua grup / All groups** untuk menghapus filter. Untuk mengeluarkan akun dari grup, kosongkan kolom **Grup** pada akun tersebut, lalu simpan.
 
+![Detail akun Instagram dengan kolom Grup dan Catatan serta tombol Simpan grup dan catatan](groups.png)
+
 ### Sesuaikan tampilan
 
 - Di **Settings → Appearance**, pilih tema **Editorial** atau **Grid**, atur warna terang, gelap, atau ikuti sistem, dan aktifkan **Compact mode** untuk menampilkan lebih banyak baris.
+
+![Dasbor SociaTa dalam tema Grid dengan bilah samping dan kartu statistik](grid.png)
 
 ## Cadangkan dan pulihkan data
 
