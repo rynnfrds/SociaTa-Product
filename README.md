@@ -92,7 +92,16 @@ Tambahkan akun lain dengan cara yang sama sesuai batas paket Anda. Akun yang ter
 
 ## Atur akun dan tampilan
 
-- Di **Automation**, klik nama akun untuk menambahkan catatan, mengatur grup, atau membuka statistik akun. Gunakan filter grup untuk memusatkan perhatian pada akun tertentu.
+### Kelompokkan akun Instagram
+
+1. Buka **Otomatisasi / Automation**, lalu klik nama akun di tabel.
+2. Isi kolom **Grup / Group**, misalnya `Toko`. Anda juga bisa mengisi **Catatan / Notes** di sini.
+3. Klik **Simpan grup dan catatan / Save group and notes**. Masukkan nama grup yang sama pada akun lain untuk mengelompokkannya.
+
+Pilih nama grup dari filter **Grup / Group** di atas tabel untuk menampilkan akun dalam grup itu. Pilih **Semua grup / All groups** untuk menghapus filter. Untuk mengeluarkan akun dari grup, kosongkan kolom **Grup** pada akun tersebut, lalu simpan.
+
+### Sesuaikan tampilan
+
 - Di **Settings → Appearance**, pilih tema **Editorial** atau **Grid**, atur warna terang, gelap, atau ikuti sistem, dan aktifkan **Compact mode** untuk menampilkan lebih banyak baris.
 
 ## Cadangkan dan pulihkan data
@@ -208,7 +217,16 @@ Repeat for other accounts within your plan limit. An account linked through the 
 
 ### Organize accounts and customize the app
 
-- In **Automation**, click an account name to add notes, assign a group, or view account statistics. Use the group filter to focus on specific accounts.
+#### Group Instagram accounts
+
+1. Open **Automation** and click an account name in the table.
+2. Enter a name in **Group**, such as `Shop`. You can add **Notes** here too.
+3. Click **Save group and notes**. Use the same group name on other accounts to group them together.
+
+Select a name in the **Group** filter above the table to show accounts in that group. Select **All groups** to clear the filter. To remove an account from a group, clear its **Group** field and save.
+
+#### Customize the app
+
 - In **Settings → Appearance**, choose **Editorial** or **Grid**, select light, dark, or system colors, and enable **Compact mode** to fit more rows on screen.
 
 ### Back up and restore data
