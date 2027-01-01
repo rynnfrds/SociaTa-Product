@@ -4,7 +4,11 @@
 
 ## Bahasa Indonesia
 
-### [v0.1.6](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.6) · Windows dan Linux
+### [v0.1.7](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.7) · Windows dan Linux
+
+- Paket desktop memeriksa integritas berkas aplikasi saat dibuka. DevTools dan mode pengujian dinonaktifkan dalam paket distribusi.
+
+### v0.1.6 · Windows dan Linux
 
 - **Kesehatan akun:** lihat status tiap akun dan penyebab gangguan. Buka Instagram langsung dari daftar akun bermasalah atau gangguan terakhir. Notifikasi muncul saat masalah baru terdeteksi atau penyebabnya berubah.
 - **Ringkasan sesi:** pantau durasi, jumlah tugas berhasil dan gagal, serta persentase keberhasilan. Menu tray menampilkan statistik 12 jam terakhir dan jumlah tugas yang menunggu tinjauan.
@@ -14,26 +18,30 @@
 - **Dasbor dan aktivitas:** tombol menyesuaikan lebar baris, garis bawah panel sinkronisasi tetap terlihat, judul kolom rata tengah, dan status berhasil berwarna hijau. Status bermasalah atau dilewati berwarna merah. Tipografi, label dan urutan tombol diperbarui.
 - **Cadangkan dan pulihkan:** JSON tanpa enkripsi berisi pengaturan, grup, catatan dan statistik. Kunci, cookie, sesi login dan log aktivitas tidak disertakan. Pemulihan mengganti pengaturan dan catatan yang cocok, serta menambahkan statistik hanya untuk tanggal yang belum ada. Simpan berkas di tempat aman.
 
-### [v0.1.5](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.5) · Windows dan Linux
+### v0.1.5 · Windows dan Linux
 
 - Riwayat lokal menyimpan 200 aktivitas selesai terbaru. Saat pertama dibuka setelah pembaruan, SociaTa merangkum riwayat yang masih tersedia di latar belakang. Otomatisasi menunggu proses ini selesai.
 - Menghapus riwayat di Pengaturan tetap mempertahankan statistik dasbor, tugas aktif, dan antrean tinjauan. Aktivitas terbaru mengikuti catatan yang tersisa.
 - Statistik harian berganti pukul 07.00 WIB. Ringkasan 12 jam terakhir dihitung per menit.
 - Nama akun dan teks status lebih tebal. Catatan perubahan bisa dibaca secara offline di Pengaturan.
 
-### [v0.1.4](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.4) · Linux
+### v0.1.4 · Linux
 
 - Tata letak lebih lebar dengan bilah samping tetap. Indikator progres Suka dan Ikuti kini sejajar.
 - Halaman Akun menampilkan jumlah akun. Pilihan Semua berlaku untuk akun yang cocok dengan filter di seluruh halaman.
 
-### [v0.1.3](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.3)
+### v0.1.3
 
 - Dasbor baru dengan tema terang dan gelap, font Nunito, serta pilihan bahasa Indonesia dan Inggris.
 - Riwayat aktivitas mendukung gulir berkelanjutan serta filter akun, status, dan tanggal.
 
 ## English
 
-### [v0.1.6](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.6) · Windows and Linux
+### [v0.1.7](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.7) · Windows and Linux
+
+- Desktop packages check application file integrity at startup. DevTools and test mode are disabled in distribution builds.
+
+### v0.1.6 · Windows and Linux
 
 - **Account health:** see each account’s status and what needs attention. Open Instagram directly from the problem accounts list or the latest interruption. Notifications alert you when an issue appears or changes.
 - **Session summary:** track elapsed time, successful and failed tasks, and the success rate. The tray menu shows results for the last 12 hours and pending reviews.
@@ -43,19 +51,19 @@
 - **Dashboard and activity:** buttons fill each row as the window resizes, the sync panel keeps its bottom border and table headings are centered. Successful outcomes appear in green and problems or skipped tasks in red. Typography, labels and button order have been updated.
 - **Backup and restore:** unencrypted JSON includes settings, groups, notes and statistics. Keys, cookies, login sessions and activity logs are excluded. Restoring replaces matching settings and notes and adds statistics only for missing dates. Store backups securely.
 
-### [v0.1.5](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.5) · Windows and Linux
+### v0.1.5 · Windows and Linux
 
 - Local history keeps the latest 200 finished activities. On first launch after updating, SociaTa summarizes available records in the background. Automation waits until this finishes.
 - Clearing history in Settings preserves dashboard statistics, active tasks and pending reviews. Recent activity reflects the remaining records.
 - Daily statistics reset at 00:00 UTC. The last 12 hours are summarized by minute.
 - Account names and status text use heavier type. Release notes are available offline in Settings.
 
-### [v0.1.4](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.4) · Linux
+### v0.1.4 · Linux
 
 - Wider layout with a fixed sidebar and aligned Like and Follow progress bars.
 - Accounts shows the account count. All applies to matching accounts across every page.
 
-### [v0.1.3](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.3)
+### v0.1.3
 
 - Redesigned dashboard with light and dark themes, Nunito, and Indonesian and English language options.
 - Continuous scrolling and combined account, status and date filters in Activity.
