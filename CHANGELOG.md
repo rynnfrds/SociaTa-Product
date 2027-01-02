@@ -4,6 +4,10 @@
 
 ## Bahasa Indonesia
 
+### v0.2.1 · Sociataz
+
+- Jika kunci tersimpan tidak dapat dibuka, aplikasi menampilkan petunjuk pemulihan. Verifikasi tidak menulis ulang kunci lisensi. Masa berlaku tiket tetap sama.
+
 ### v0.2.0 · Sociataz
 
 - SociaTa kini bernama Sociataz. Profil, riwayat, dan lisensi tetap menggunakan lokasi lama.
@@ -42,6 +46,10 @@
 - Riwayat aktivitas mendukung gulir berkelanjutan serta filter akun, status, dan tanggal.
 
 ## English
+
+### v0.2.1 · Sociataz
+
+- Show recovery steps when saved keys cannot be unlocked. Verification leaves the saved license key unchanged and respects the existing ticket deadline.
 
 ### v0.2.0 · Sociataz
 
