@@ -1,8 +1,14 @@
-# SociaTa Desktop · Changelog
+# Sociataz Desktop · Changelog
 
 [Bahasa Indonesia](#bahasa-indonesia) · [English](#english) · [Unduhan / Downloads](https://github.com/rynnfrds/SociaTa-Product/releases)
 
 ## Bahasa Indonesia
+
+### v0.2.0 · Sociataz
+
+- SociaTa kini bernama Sociataz. Profil, riwayat, dan lisensi tetap menggunakan lokasi lama.
+- Atur Suka dan Ikuti untuk beberapa akun sekaligus. Periksa akun bermasalah dan lihat waktu aktivitas hingga detik.
+- Blood Browser 0.1.14 opsional untuk Linux x64 AVX2, dipasang terpisah. Pilih satu akun atau semua akun siap. TLS Blood belum diaudit. Chromium tetap menjadi pilihan awal.
 
 ### [v0.1.7](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.7) · Windows dan Linux
 
@@ -36,6 +42,12 @@
 - Riwayat aktivitas mendukung gulir berkelanjutan serta filter akun, status, dan tanggal.
 
 ## English
+
+### v0.2.0 · Sociataz
+
+- SociaTa is now Sociataz. Profiles, history and licenses keep their existing location.
+- Set Like and Follow preferences in bulk, inspect account issues and see activity timestamps down to the second.
+- Optional Blood Browser 0.1.14 for Linux x64 AVX2 requires separate installation. Select one account or all eligible accounts. Blood TLS is unaudited. Chromium remains the default.
 
 ### [v0.1.7](https://github.com/rynnfrds/SociaTa-Product/releases/tag/v0.1.7) · Windows and Linux
 

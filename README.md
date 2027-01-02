@@ -1,5 +1,5 @@
 <p align="center"><img src="logo.png" width="76" alt=""></p>
-<h1 align="center">SociaTa</h1>
+<h1 align="center">Sociataz</h1>
 <p align="center"><a href="#bahasa-indonesia">Bahasa Indonesia</a> · <a href="#english">English</a></p>
 <h2 id="bahasa-indonesia">Bahasa Indonesia</h2>
 <p align="center">Kelola akun Instagram, pantau tugas PR.SOCIAL, dan tinjau aktivitas dari satu aplikasi desktop.</p>
@@ -7,18 +7,20 @@
   <a href="https://github.com/rynnfrds/SociaTa-Product/releases/latest">Rilis terbaru</a>
 </p>
 
-![Dasbor SociaTa dalam tema Editorial, dengan ringkasan sesi, grafik tujuh hari, dan aktivitas terbaru](overview.png)
+![Dasbor Sociataz dalam tema Editorial, dengan ringkasan sesi, grafik tujuh hari, dan aktivitas terbaru](overview.png)
 
 *Semua tangkapan layar menggunakan akun dan aktivitas contoh.*
 
+SociaTa berganti nama menjadi Sociataz di v0.2.0. Profil dan lisensi tetap memakai lokasi lama. Chromium tetap menjadi peramban utama.
+
 ## Sebelum memulai
 
-SociaTa membantu mengelola tugas Like dan Follow PR.SOCIAL untuk akun Instagram Anda. Untuk menggunakannya, siapkan:
+Sociataz membantu mengelola tugas Like dan Follow PR.SOCIAL untuk akun Instagram Anda. Untuk menggunakannya, siapkan:
 
 - Komputer Windows 64-bit atau Linux x86_64 dan koneksi internet.
-- Akun PR.SOCIAL beserta **Worker key**, yaitu kode untuk menghubungkan SociaTa ke PR.SOCIAL.
+- Akun PR.SOCIAL beserta **Worker key**, yaitu kode untuk menghubungkan Sociataz ke PR.SOCIAL.
 - Akun Instagram yang Anda miliki atau berwenang kelola.
-- Kode lisensi SociaTa dari penjual, atau akses percobaan jika tersedia.
+- Kode lisensi Sociataz dari penjual, atau akses percobaan jika tersedia.
 
 ## 1. Unduh dan buka aplikasi
 
@@ -28,9 +30,9 @@ Buka **Rilis terbaru**, lalu pilih satu berkas di bagian **Assets** sesuai siste
 
 1. Pilih installer `.exe`.
 2. Buka file yang selesai diunduh dan ikuti petunjuk pemasangan.
-3. Buka SociaTa dari komputer Anda.
+3. Buka Sociataz dari komputer Anda.
 
-Windows mungkin menampilkan peringatan penerbit tidak dikenal karena installer belum memiliki tanda tangan digital. Pastikan Anda mengunduhnya dari [halaman rilis resmi SociaTa](https://github.com/rynnfrds/SociaTa-Product/releases).
+Windows mungkin menampilkan peringatan penerbit tidak dikenal karena installer belum memiliki tanda tangan digital. Pastikan Anda mengunduhnya dari [halaman rilis resmi Sociataz](https://github.com/rynnfrds/SociaTa-Product/releases).
 
 ### Linux
 
@@ -39,15 +41,15 @@ Windows mungkin menampilkan peringatan penerbit tidak dikenal karena installer b
 3. Buka terminal di folder tersebut, lalu jalankan perintah berikut dengan mengganti `<versi>` sesuai nama berkas:
 
 ```sh
-chmod +x "SociaTa-<versi>-x86_64.AppImage"
-./"SociaTa-<versi>-x86_64.AppImage"
+chmod +x "Sociataz-<versi>-x86_64.AppImage"
+./"Sociataz-<versi>-x86_64.AppImage"
 ```
 
 Anda hanya perlu mengunduh satu file untuk sistem operasi Anda; file lain di halaman rilis tidak perlu dibuka.
 
-## 2. Aktifkan SociaTa
+## 2. Aktifkan Sociataz
 
-1. Buka menu **License** di SociaTa.
+1. Buka menu **License** di Sociataz.
 2. Masukkan kode lisensi yang Anda terima dari penjual, lalu klik **Activate license**.
 3. Jika tersedia tombol **Start trial**, Anda juga dapat memilihnya untuk mencoba aplikasi.
 
@@ -59,14 +61,14 @@ Masa aktif lisensi dimulai saat pertama kali diaktifkan. Simpan kode lisensi di 
 2. Masukkan Worker key PR.SOCIAL Anda pada kolom yang tersedia. Kode ini biasanya diawali `prsa_`.
 3. Klik **Connect**. Jika ingin menyimpan kode di komputer pribadi, centang **Remember key** sebelum menghubungkan.
 
-Worker key berbeda dari kata sandi Instagram dan kode lisensi SociaTa. Jangan bagikan kode ini kepada orang lain.
+Worker key berbeda dari kata sandi Instagram dan kode lisensi Sociataz. Jangan bagikan kode ini kepada orang lain.
 
 ## 4. Tambahkan akun Instagram
 
 1. Buka menu **Automation**, lalu klik **Link account**.
 2. Masukkan nama pengguna Instagram tanpa tanda `@`, lalu pilih **Link account**.
 3. Pada akun yang muncul, klik **Sign in**. Masuk ke Instagram di jendela yang terbuka.
-4. Kembali ke SociaTa. Status **Saved session** berarti sesi masuk tersimpan di komputer tersebut.
+4. Kembali ke Sociataz. Status **Saved session** berarti sesi masuk tersimpan di komputer tersebut.
 
 Tambahkan akun lain dengan cara yang sama sesuai batas paket Anda. Akun yang terhubung melalui situs PR.SOCIAL biasa tidak dapat sekaligus terhubung ke Worker key.
 
@@ -108,7 +110,7 @@ Pilih nama grup dari filter **Grup / Group** di atas tabel untuk menampilkan aku
 
 - Di **Settings → Appearance**, pilih tema **Editorial** atau **Grid**, atur warna terang, gelap, atau ikuti sistem, dan aktifkan **Compact mode** untuk menampilkan lebih banyak baris.
 
-![Dasbor SociaTa dalam tema Grid dengan bilah samping dan kartu statistik](grid.png)
+![Dasbor Sociataz dalam tema Grid dengan bilah samping dan kartu statistik](grid.png)
 
 ## Cadangkan dan pulihkan data
 
@@ -118,26 +120,26 @@ Jeda sinkronisasi dan selesaikan tugas aktif sebelum memilih **Restore backup**.
 
 ## Penggunaan RAM
 
-RAM dipakai oleh dashboard SociaTa dan jendela Instagram yang sedang terbuka. Makin banyak jendela Instagram yang bekerja bersamaan, makin besar penggunaan RAM. Akun yang tersimpan tidak harus memiliki jendela terbuka setiap saat.
+RAM dipakai oleh dashboard Sociataz dan jendela Instagram yang sedang terbuka. Makin banyak jendela Instagram yang bekerja bersamaan, makin besar penggunaan RAM. Akun yang tersimpan tidak harus memiliki jendela terbuka setiap saat.
 
 Di **Settings → Instagram browser**, Anda bisa mengatur:
 
 | Pengaturan | Apa pengaruhnya? |
 | --- | --- |
-| **Low memory mode** | Pilihan awal untuk komputer dengan RAM terbatas. SociaTa memakai satu slot browser dan menutup browser latar belakang yang menganggur setelah 5 detik. Akun dapat menunggu giliran lebih lama. |
+| **Low memory mode** | Pilihan awal untuk komputer dengan RAM terbatas. Sociataz memakai satu slot browser dan menutup browser latar belakang yang menganggur setelah 5 detik. Akun dapat menunggu giliran lebih lama. |
 | **Concurrent browser slots** | Jumlah browser Instagram yang boleh bekerja bersamaan ketika mode hemat RAM mati. Mulai dari satu slot jika komputer terasa berat. |
 | **Close idle browsers after (seconds)** | Jeda sebelum browser latar belakang yang menganggur ditutup. Jeda lebih singkat membantu membebaskan RAM lebih cepat. |
 | **Memory budget for new browsers (MiB)** | Ambang untuk membuka browser Instagram baru. Setelan awal 4.096 MiB (4 GiB). Ini bukan batas total RAM dan tidak menghentikan tugas yang sedang berjalan. |
 
-Jeda automation sebelum mengubah mode hemat RAM, slot, atau waktu tutup browser. Tutup jendela Instagram yang Anda buka jika sudah selesai memantau. Jika **Keep running in the system tray when closed** aktif, menutup dashboard tetap membiarkan SociaTa berjalan di area notifikasi.
+Jeda automation sebelum mengubah mode hemat RAM, slot, atau waktu tutup browser. Tutup jendela Instagram yang Anda buka jika sudah selesai memantau. Jika **Keep running in the system tray when closed** aktif, menutup dashboard tetap membiarkan Sociataz berjalan di area notifikasi.
 
 ## Pertanyaan umum
 
 ### Bagaimana cara memperbarui aplikasi?
 
-Mulai v0.1.1, SociaTa memeriksa pembaruan saat dibuka. Saat tombol **Ready to install** muncul di **License**, selesaikan tugas yang sedang berjalan dan hentikan sinkronisasi serta automation, lalu klik tombol tersebut. Jika pembaruan gagal, unduh installer dari [rilis terbaru](https://github.com/rynnfrds/SociaTa-Product/releases/latest).
+Mulai v0.1.1, Sociataz memeriksa pembaruan saat dibuka. Saat tombol **Ready to install** muncul di **License**, selesaikan tugas yang sedang berjalan dan hentikan sinkronisasi serta automation, lalu klik tombol tersebut. Jika pembaruan gagal, unduh installer dari [rilis terbaru](https://github.com/rynnfrds/SociaTa-Product/releases/latest).
 
-Jika Anda masih memakai v0.1.0, keluar dari SociaTa terlebih dahulu, termasuk melalui ikon aplikasi di area notifikasi dekat jam komputer, lalu pasang v0.1.1 secara manual satu kali.
+Jika Anda masih memakai v0.1.0, keluar dari Sociataz terlebih dahulu, termasuk melalui ikon aplikasi di area notifikasi dekat jam komputer, lalu pasang v0.1.1 secara manual satu kali.
 
 ### Bagaimana cara membeli atau memperpanjang lisensi?
 
@@ -161,7 +163,9 @@ Gunakan hanya akun yang Anda miliki atau berwenang kelola. Patuhi ketentuan Inst
 
 <h2 id="english">English</h2>
 
-SociaTa is a desktop app for managing PR.SOCIAL Instagram tasks, monitoring accounts, and reviewing activity.
+Sociataz is a desktop app for managing PR.SOCIAL Instagram tasks, monitoring accounts, and reviewing activity.
+
+SociaTa became Sociataz in v0.2.0. Profiles and licenses keep their existing location. Chromium remains the default browser.
 
 **[Latest release](https://github.com/rynnfrds/SociaTa-Product/releases/latest)**
 
@@ -169,9 +173,9 @@ The screenshots above use example accounts and activity.
 
 ### Before you begin
 
-You need a Windows 64-bit or Linux x86_64 computer, an internet connection, a PR.SOCIAL account and **Worker key**, Instagram accounts you own or are authorized to manage, and a SociaTa license key or a trial if available.
+You need a Windows 64-bit or Linux x86_64 computer, an internet connection, a PR.SOCIAL account and **Worker key**, Instagram accounts you own or are authorized to manage, and a Sociataz license key or a trial if available.
 
-### 1. Install and open SociaTa
+### 1. Install and open Sociataz
 
 Open **Latest release** and choose one file under **Assets** for your operating system.
 
@@ -180,26 +184,26 @@ Open **Latest release** and choose one file under **Assets** for your operating 
 **Linux:** Download the AppImage to a writable folder such as Downloads. Open a terminal in that folder and run the following, replacing `<version>` with the version in the filename:
 
 ```sh
-chmod +x "SociaTa-<version>-x86_64.AppImage"
-./"SociaTa-<version>-x86_64.AppImage"
+chmod +x "Sociataz-<version>-x86_64.AppImage"
+./"Sociataz-<version>-x86_64.AppImage"
 ```
 
 Download only the file for your operating system. You do not need to open the other release files.
 
-### 2. Activate SociaTa
+### 2. Activate Sociataz
 
 Open **License**, enter the license key supplied by the seller, and click **Activate license**. Alternatively, select **Start trial** if it is available. Your license period starts on first activation. Keep your key safe in case you change computers.
 
 ### 3. Connect PR.SOCIAL
 
-Open **Settings**, enter your PR.SOCIAL Worker key (usually beginning with `prsa_`), and click **Connect**. On a personal computer, select **Remember key** before connecting if you want to save it. The Worker key is different from your Instagram password and SociaTa license key; do not share it.
+Open **Settings**, enter your PR.SOCIAL Worker key (usually beginning with `prsa_`), and click **Connect**. On a personal computer, select **Remember key** before connecting if you want to save it. The Worker key is different from your Instagram password and Sociataz license key; do not share it.
 
 ### 4. Add Instagram accounts
 
 1. Open **Automation** and click **Link account**.
 2. Enter the Instagram username without `@`, then select **Link account**.
 3. Click **Sign in** for the account and sign in through the Instagram window.
-4. Return to SociaTa. **Saved session** means the sign-in session is saved on this computer.
+4. Return to Sociataz. **Saved session** means the sign-in session is saved on this computer.
 
 Repeat for other accounts within your plan limit. An account linked through the regular PR.SOCIAL website cannot also be linked to a Worker key.
 
@@ -249,16 +253,16 @@ Under **Settings → Instagram browser**, you can adjust:
 
 | Setting | What it does |
 | --- | --- |
-| **Low memory mode** | A good starting point for computers with limited RAM. SociaTa uses one browser slot and closes idle background browsers after 5 seconds. Accounts may wait longer for their turn. |
+| **Low memory mode** | A good starting point for computers with limited RAM. Sociataz uses one browser slot and closes idle background browsers after 5 seconds. Accounts may wait longer for their turn. |
 | **Concurrent browser slots** | How many Instagram browsers can work at once when Low memory mode is off. Start with one if your computer feels slow. |
 | **Close idle browsers after (seconds)** | How long an idle background browser stays open. A shorter wait can free RAM sooner. |
 | **Memory budget for new browsers (MiB)** | The threshold for opening a new Instagram browser. The default is 4,096 MiB (4 GiB). This is not a total RAM cap and does not stop running tasks. |
 
-Pause automation before changing Low memory mode, slot count, or idle timeout. Close Instagram windows you opened when you are done watching them. If **Keep running in the system tray when closed** is on, SociaTa keeps running in the notification area after you close the dashboard.
+Pause automation before changing Low memory mode, slot count, or idle timeout. Close Instagram windows you opened when you are done watching them. If **Keep running in the system tray when closed** is on, Sociataz keeps running in the notification area after you close the dashboard.
 
 ### Frequently asked questions
 
-**How do I update?** Starting with v0.1.1, SociaTa checks for updates when opened. When **Ready to install** appears in **License**, finish active tasks, stop sync and automation, then click it. If an update fails, download the installer from the [latest release](https://github.com/rynnfrds/SociaTa-Product/releases/latest). If you still use v0.1.0, quit SociaTa completely, including from its icon in the notification area near the clock, and install v0.1.1 manually once.
+**How do I update?** Starting with v0.1.1, Sociataz checks for updates when opened. When **Ready to install** appears in **License**, finish active tasks, stop sync and automation, then click it. If an update fails, download the installer from the [latest release](https://github.com/rynnfrds/SociaTa-Product/releases/latest). If you still use v0.1.0, quit Sociataz completely, including from its icon in the notification area near the clock, and install v0.1.1 manually once.
 
 **How do I buy or renew a license?** Open **License** to see available plans. Use **Buy license** or **Renew license** if available; otherwise contact the seller.
 
